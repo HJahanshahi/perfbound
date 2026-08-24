@@ -830,9 +830,9 @@ def make_figure5():
               edgecolor='0.7', columnspacing=1.5)
 
     plt.tight_layout(rect=[0, 0.10, 1, 1])
-    plt.savefig(OUT / 'fig4_normalized_comparison.pdf', bbox_inches='tight', facecolor='white')
-    plt.savefig(OUT / 'fig4_normalized_comparison.png', bbox_inches='tight', facecolor='white', dpi=300)
-    print(f"  Wrote: {OUT}/fig4_normalized_comparison.{{pdf,png}}")
+    plt.savefig(OUT / 'fig8_normalized_comparison.pdf', bbox_inches='tight', facecolor='white')
+    plt.savefig(OUT / 'fig8_normalized_comparison.png', bbox_inches='tight', facecolor='white', dpi=300)
+    print(f"  Wrote: {OUT}/fig8_normalized_comparison.{{pdf,png}}")
     plt.close()
 
 
@@ -1196,9 +1196,9 @@ def make_figure7_two_regime():
     fig.legend(handles_a, labels_a, loc='upper center',
                bbox_to_anchor=(0.5, -0.03), ncol=2,
                fontsize=F_LEGEND, framealpha=0.95, frameon=True)
-    plt.savefig(OUT/'fig5_two_regime.pdf', bbox_inches='tight', facecolor='white')
-    plt.savefig(OUT/'fig5_two_regime.png', bbox_inches='tight', facecolor='white', dpi=300)
-    plt.close(); print('Saved fig5_two_regime')
+    plt.savefig(OUT/'fig4_two_regime.pdf', bbox_inches='tight', facecolor='white')
+    plt.savefig(OUT/'fig4_two_regime.png', bbox_inches='tight', facecolor='white', dpi=300)
+    plt.close(); print('Saved fig4_two_regime')
 
 def make_figure8_uncertainty():
     bt = cache_bootstraps()
@@ -1243,9 +1243,9 @@ def make_figure8_uncertainty():
     fig.legend(handles_a + handles_b, labels_a + labels_b,
                loc='upper center', bbox_to_anchor=(0.5, -0.03), ncol=3,
                fontsize=F_LEGEND, framealpha=0.95, frameon=True)
-    plt.savefig(OUT/'fig6_uncertainty.pdf', bbox_inches='tight', facecolor='white')
-    plt.savefig(OUT/'fig6_uncertainty.png', bbox_inches='tight', facecolor='white', dpi=300)
-    plt.close(); print('Saved fig6_uncertainty')
+    plt.savefig(OUT/'fig5_uncertainty.pdf', bbox_inches='tight', facecolor='white')
+    plt.savefig(OUT/'fig5_uncertainty.png', bbox_inches='tight', facecolor='white', dpi=300)
+    plt.close(); print('Saved fig5_uncertainty')
 
 def make_figure9_synth():
     sg = cache_synth()
@@ -1266,9 +1266,9 @@ def make_figure9_synth():
     cb = fig.colorbar(im, ax=axes, shrink=0.78)
     cb.set_label('Selection accuracy', fontsize=F_AXLABEL)
     cb.ax.tick_params(labelsize=F_TICK)
-    plt.savefig(OUT/'fig7_synthetic.pdf', bbox_inches='tight', facecolor='white')
-    plt.savefig(OUT/'fig7_synthetic.png', bbox_inches='tight', facecolor='white', dpi=300)
-    plt.close(); print('Saved fig7_synthetic')
+    plt.savefig(OUT/'fig6_synthetic.pdf', bbox_inches='tight', facecolor='white')
+    plt.savefig(OUT/'fig6_synthetic.png', bbox_inches='tight', facecolor='white', dpi=300)
+    plt.close(); print('Saved fig6_synthetic')
 
 def make_figure10_prospective():
     A = _prospective('A'); B = _prospective('B')
@@ -1321,9 +1321,9 @@ def make_figure10_prospective():
     fig.legend(handles_a + handles_b, labels_a + labels_b,
                loc='upper center', bbox_to_anchor=(0.5, -0.03), ncol=3,
                fontsize=F_LEGEND, framealpha=0.95, frameon=True)
-    plt.savefig(OUT/'fig8_prospective.pdf', bbox_inches='tight', facecolor='white')
-    plt.savefig(OUT/'fig8_prospective.png', bbox_inches='tight', facecolor='white', dpi=300)
-    plt.close(); print('Saved fig8_prospective')
+    plt.savefig(OUT/'fig7_prospective.pdf', bbox_inches='tight', facecolor='white')
+    plt.savefig(OUT/'fig7_prospective.png', bbox_inches='tight', facecolor='white', dpi=300)
+    plt.close(); print('Saved fig7_prospective')
 
 
 if __name__ == '__main__':
