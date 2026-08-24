@@ -1,0 +1,33 @@
+{
+  "frozen_on": "2026-08-21",
+  "frozen_before_data_collection": true,
+  "pooled_saturation_params_Emax_k_b": [
+    7.743094252887597,
+    13.266407101690834,
+    1.892554636730392e-18
+  ],
+  "predictions": {
+    "P1_validity": "At least 95% of all new observations (every phase) lie above the pooled boundary curve f(s)=7.743(1-exp(-13.266 s)). Target from tau: 98%; pre-registered pass threshold: 95% to allow for task-composition shift.",
+    "P2_extrapolation_pooled_p2": {
+      "0.35": 7.669,
+      "0.4": 7.705
+    },
+    "P2_statement": "Pooled 2nd-percentile error at 0.35 and 0.40 m/s remains within [6.5, 9.0] mm (asymptote regime), i.e., does NOT continue rising linearly (linear extrapolation from low-speed slope would predict >12 mm).",
+    "P3_per_type_extrapolation_p2": {
+      "square": {
+        "0.35": 7.601,
+        "0.4": 7.624
+      },
+      "circle": {
+        "0.35": 6.372,
+        "0.4": 6.379
+      },
+      "figure8": {
+        "0.35": 11.135,
+        "0.4": 11.36
+      }
+    },
+    "P4_novel_geometry_form": "For each novel geometry (star, spiral, random), fitting the five-family library to its per-speed p2 points selects a SATURATING (concave, bounded) family, not linear/power growth.",
+    "P5_novel_geometry_level": "Novel-geometry asymptotes E_max fall in the range spanned by the training geometries [5.5, 12.0] mm."
+  }
+}

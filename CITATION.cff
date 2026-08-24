@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "perfbound: data-driven discovery of performance boundaries"
+authors:
+  - family-names: Jahanshahi
+    given-names: Hadi
+    email: hadij@yorku.ca
+    affiliation: "Department of Mechanical Engineering, York University, Toronto, Canada"
+  - family-names: Zhu
+    given-names: Zheng Hong
+    affiliation: "Department of Mechanical Engineering, York University, Toronto, Canada"
+version: 0.1.0
+date-released: 2026-08-24
+preferred-citation:
+  type: article
+  title: "Data-Driven Discovery of Performance Boundaries in Robotic Systems through Extreme Quantile Estimation"
+  journal: "PLOS ONE"
+  year: 2026
+  authors:
+    - family-names: Jahanshahi
+      given-names: Hamidreza
+    - family-names: Zhu
+      given-names: Z.
+repository-code: "https://github.com/HJahanshahi/perfbound"

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "perfbound"
+version = "0.1.0"
+description = "Data-driven discovery of performance boundaries via extreme conditional quantiles and BIC model selection"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Hadi Jahanshahi", email = "hadij@yorku.ca"}, {name = "Zheng Hong (George) Zhu"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.21", "scipy>=1.7"]
+
+[project.urls]
+Repository = "https://github.com/HJahanshahi/perfbound"
+
+[tool.setuptools]
+packages = ["perfbound"]

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+fig_cache/
+figures_publication/
+# large raw-data patterns outside data/ (data/ itself is tracked)
+/ii_mbrl_extended_*.json
+/ii_mbrl_prospective_*.json
+/pushing_per_push.csv
+pushing_data/
